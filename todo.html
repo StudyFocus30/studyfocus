@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do — StudyFocus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">StudyFocus</a>
+      <nav class="main-nav">
+        <a href="planner.html">Planner</a>
+        <a href="todo.html">To-Do</a>
+        <a href="timer.html">Timer</a>
+        <a href="motivation.html">Motivation</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>To-Do List</h2>
+      <form id="todo-form" class="row" onsubmit="return false;">
+        <input id="todo-input" placeholder="Vazifa yozing..." autocomplete="off" />
+        <button class="btn primary" id="add-btn" type="button">Qo'shish</button>
+      </form>
+
+      <ul id="todo-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

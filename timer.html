@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Timer — StudyFocus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">StudyFocus</a>
+      <nav class="main-nav">
+        <a href="planner.html">Planner</a>
+        <a href="todo.html">To-Do</a>
+        <a href="timer.html">Timer</a>
+        <a href="motivation.html">Motivation</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel timer-panel">
+      <h2>Pomodoro Timer</h2>
+      <div class="timer-display" aria-live="polite">
+        <span id="timer-min">25</span><span class="colon">:</span><span id="timer-sec">00</span>
+      </div>
+
+      <div class="timer-controls">
+        <button class="btn primary" id="start-timer">Start</button>
+        <button class="btn" id="pause-timer">Pause</button>
+        <button class="btn" id="reset-timer">Reset</button>
+      </div>
+
+      <div class="timer-config">
+        <label for="custom-min">Vaqt (daqiqalarda):</label>
+        <input id="custom-min" type="number" min="1" placeholder="25" />
+        <button class="btn" id="apply-min">Saqlash</button>
+        <p class="muted">Sozlangan vaqt brauzerda saqlanadi va keyingi tashrifda tiklanadi.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planner — StudyFocus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">StudyFocus</a>
+      <nav class="main-nav">
+        <a href="planner.html">Planner</a>
+        <a href="todo.html">To-Do</a>
+        <a href="timer.html">Timer</a>
+        <a href="motivation.html">Motivation</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Study Planner</h2>
+      <form id="planner-form" class="row" onsubmit="return false;">
+        <input id="planner-input" placeholder="Fan yoki mavzu nomi" autocomplete="off" />
+        <select id="planner-day">
+          <option value="today">Bugun</option>
+          <option value="mon">Dushanba</option>
+          <option value="tue">Seshanba</option>
+          <option value="wed">Chorshanba</option>
+          <option value="thu">Payshanba</option>
+          <option value="fri">Juma</option>
+          <option value="sat">Shanba</option>
+          <option value="sun">Yakshanba</option>
+        </select>
+        <button class="btn primary" id="planner-add" type="button">Qo'shish</button>
+      </form>
+
+      <div id="planner-lists" class="planner-lists"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

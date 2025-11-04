@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StudyFocus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">StudyFocus</a>
+      <nav class="main-nav">
+        <a href="planner.html">Planner</a>
+        <a href="todo.html">To-Do</a>
+        <a href="timer.html">Timer</a>
+        <a href="motivation.html">Motivation</a>
+        <a href="progress.html">Progress</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>StudyFocus</h1>
+      <p class="lead">Universitetga tayyorgarlik va o'qishda samarali bo'lish uchun kerakli vositalar: Planner, To‑Do,
+        Timer va Progress.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="planner.html">Boshlash — Planner</a>
+        <a class="btn" href="todo.html">To-Do List</a>
+      </div>
+    </section>
+
+    <section class="cards-grid">
+      <a class="card" href="planner.html">
+        <div class="card-emoji">📅</div>
+        <h3>Study Planner</h3>
+        <p>Kunlik va haftalik reja. Qo'shing, bajarildi deb belgilang — hammasi saqlanadi.</p>
+      </a>
+
+      <a class="card" href="todo.html">
+        <div class="card-emoji">✅</div>
+        <h3>To-Do List</h3>
+        <p>Kundalik vazifalar — qo'shish, o'chirish va bajarildi belgilash.</p>
+      </a>
+
+      <a class="card" href="timer.html">
+        <div class="card-emoji">⏳</div>
+        <h3>Pomodoro Timer</h3>
+        <p>O'zingiz istagan daqiqani kiriting — va timer ishga tushadi. Sozlama saqlanadi.</p>
+      </a>
+
+      <a class="card" href="motivation.html">
+        <div class="card-emoji">💬</div>
+        <h3>Motivation</h3>
+        <p>Kunlik motivatsion so'zlar va maslahatlar.</p>
+      </a>
+    </section>
+
+    <section class="progress-section">
+      <h2>📊 Umumiy Progress</h2>
+      <div class="progress-wrap">
+        <div class="progress-bar">
+          <div class="progress-fill" id="home-progress-fill" style="width:0%"></div>
+        </div>
+        <p class="progress-text"><strong id="home-progress-percent">0%</strong> complete</p>
+      </div>
+      <p class="muted">Progress Planner va To-Do asosida hisoblanadi.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> StudyFocus</p>
+    </div>
+    <br>
+    <div class="container">
+      <p> <span id="year"></span> Developed by Zafar Shavkatov</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
